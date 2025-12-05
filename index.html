@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Challenge24</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+
+  <!-- START PAGE -->
+  <div id="start-page" class="card center">
+    <h1>Quiz Challenge 24</h1>
+    <p>গণঅভ্যুত্থান ২০২৪: পরবর্তী চ্যালেঞ্জ কুইজ</p>
+    <button class="start-btn" onclick="startQuiz()">Start</button>
+  </div>
+
+  <!-- QUIZ PAGE -->
+  <div id="quiz-page" class="card hidden">
+
+    <div class="top-bar">
+      <div class="timer-box">⏳ <span id="timer">10</span></div>
+    </div>
+
+    <p class="q-count">Question <span id="q-num">1</span> of <span id="q-total"></span></p>
+
+    <div class="progress">
+      <div id="progress-bar"></div>
+    </div>
+
+    <h2 id="question-text"></h2>
+
+    <div id="options" class="options"></div>
+
+    <div class="btn-row">
+      <button id="next-btn" class="next-btn" disabled onclick="nextQuestion()">Next Question</button>
+      <button id="result-btn" class="result-btn" disabled onclick="showResult()">Show Results</button>
+    </div>
+
+  </div>
+
+  <!-- RESULT PAGE -->
+  <div id="result-page" class="card hidden center">
+    <h1>Your Result</h1>
+    <p id="percent-text"></p>
+    <p id="correct-text"></p>
+    <p id="wrong-text"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
