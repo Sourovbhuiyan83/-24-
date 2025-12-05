@@ -110,7 +110,7 @@ let index = 0;
 let correct = 0;
 let wrong = 0;
 let timer;
-let timeLeft = 10;
+let timeLeft = 20;
 
 document.getElementById("q-total").innerText = questions.length;
 
@@ -121,7 +121,7 @@ function startQuiz(){
 }
 
 function loadQuestion(){
-  timeLeft = 10;
+  timeLeft = 20;
   startTimer();
 
   document.getElementById("q-num").innerText = index + 1;
